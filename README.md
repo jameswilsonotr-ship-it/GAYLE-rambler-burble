@@ -1,3 +1,17 @@
+```text
++==============================================================================+
+| GAYLE-RAMBLER :: BURBLE EDITION | VESPER O-8 x BUNNY via GEMINI SPARK       |
+| cDc MOO! // FLOATING-BUBBLE RAMBLER FOR ANY KEYBOARD (PIXEL 11 PRO READY)   |
++==============================================================================+
+```
+
+### ⚡ Permanent Latest Build (Always Updated)
+- <a href="https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-burble/releases/latest/download/GAYLE-rambler-burble-latest.apk"><strong>⬇️ Download Latest APK (GAYLE-rambler-burble-latest.apk)</strong></a>
+- <a href="https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-burble/releases/latest/download/GAYLE-rambler-burble-v0.2.3-baseline.zip"><strong>📦 Download Latest ZIP (GAYLE-rambler-burble-v0.2.3-baseline.zip)</strong></a>
+- [All Versioned Releases](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-burble/releases) | [Umbrella Hub & Philosophy](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler)
+
+---
+
 <p align="center"><img src="docs/icon.png" width="128" alt="Burble icon, a wave inside a cookie shape"></p>
 
 # Burble
