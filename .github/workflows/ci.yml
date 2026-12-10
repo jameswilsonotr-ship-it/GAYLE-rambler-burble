@@ -6,6 +6,7 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -36,3 +37,20 @@ jobs:
           "$sdkmanager" --install "$ANDROID_PLATFORM" "build-tools;$ANDROID_BUILD_TOOLS" > /dev/null
 
       - run: ./gradlew --no-daemon assembleDebug testDebugUnitTest lintRelease
+
+      - name: Upload Debug APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: gayle-rambler-burble-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+
+      - name: Upload Unit Test & Lint Reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gayle-rambler-burble-test-reports
+          path: |
+            app/build/reports/tests/
+            app/build/reports/lint-results*.html
+          if-no-files-found: ignore
