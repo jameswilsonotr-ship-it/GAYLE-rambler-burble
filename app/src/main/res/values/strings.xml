@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Burble</string>
+    <string name="app_name">GAYLE Burble</string>
     <string name="a11y_desc">Lets Burble show its bubble and type your dictated words into the text field you\'re in. It looks only at text fields, keeps nothing it reads, and sends Google only the app\'s name, with your audio.</string>
     <string name="mic_channel">Dictation</string>
     <string name="mic_listening">Listening</string>

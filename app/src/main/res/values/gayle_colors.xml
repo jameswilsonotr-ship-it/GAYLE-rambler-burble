@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="UnusedResources">
+    <!-- Canonical GAYLE Vesper O-8 Navy Palette -->
+    <color name="gayle_bg">#070E1A</color>
+    <color name="gayle_surface">#0D1B2A</color>
+    <color name="gayle_surface_variant">#132942</color>
+    <color name="gayle_primary">#0047AB</color>
+    <color name="gayle_accent">#00E5FF</color>
+    <color name="gayle_accent_soft">#38BDF8</color>
+    <color name="gayle_text">#F1F5F9</color>
+    <color name="gayle_muted">#94A3B8</color>
+    <color name="gayle_border">#1E3A5F</color>
+    <color name="gayle_badge_burble">#00E5FF</color>
+</resources>

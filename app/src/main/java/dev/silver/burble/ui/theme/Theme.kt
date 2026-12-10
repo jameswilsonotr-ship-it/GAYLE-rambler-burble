@@ -25,8 +25,8 @@ import dev.silver.burble.R
 // Without dynamic colour (Material You off, some OEM skins) the app falls back to the blue
 // Google's own apps use, not Material's baseline purple.
 private val GoogleLight = lightColorScheme(
-    primary = Color(0xFF0B57D0), onPrimary = Color.White,
-    primaryContainer = Color(0xFFD3E3FD), onPrimaryContainer = Color(0xFF041E49),
+    primary = Color(0xFF0047AB), onPrimary = Color.White,
+    primaryContainer = Color(0xFFD3E3FD), onPrimaryContainer = Color(0xFF070E1A),
     secondary = Color(0xFF00639B), onSecondary = Color.White,
     secondaryContainer = Color(0xFFC2E7FF), onSecondaryContainer = Color(0xFF001D35),
     tertiary = Color(0xFF146C2E), onTertiary = Color.White,
@@ -37,15 +37,15 @@ private val GoogleLight = lightColorScheme(
 )
 
 private val GoogleDark = darkColorScheme(
-    primary = Color(0xFFA8C7FA), onPrimary = Color(0xFF062E6F),
-    primaryContainer = Color(0xFF0842A0), onPrimaryContainer = Color(0xFFD3E3FD),
-    secondary = Color(0xFF7FCFFF), onSecondary = Color(0xFF003355),
-    secondaryContainer = Color(0xFF004A77), onSecondaryContainer = Color(0xFFC2E7FF),
+    primary = Color(0xFF00E5FF), onPrimary = Color(0xFF070E1A),
+    primaryContainer = Color(0xFF0047AB), onPrimaryContainer = Color(0xFFF1F5F9),
+    secondary = Color(0xFF38BDF8), onSecondary = Color(0xFF070E1A),
+    secondaryContainer = Color(0xFF132942), onSecondaryContainer = Color(0xFFF1F5F9),
     tertiary = Color(0xFF6DD58C), onTertiary = Color(0xFF0A3818),
     tertiaryContainer = Color(0xFF0F5223), onTertiaryContainer = Color(0xFFC4EED0),
-    background = Color(0xFF131314), surface = Color(0xFF131314),
-    surfaceContainer = Color(0xFF1E1F20), surfaceContainerHigh = Color(0xFF282A2C),
-    onSurface = Color(0xFFE3E3E3), onSurfaceVariant = Color(0xFFC4C7C5),
+    background = Color(0xFF070E1A), surface = Color(0xFF070E1A),
+    surfaceContainer = Color(0xFF0D1B2A), surfaceContainerHigh = Color(0xFF132942),
+    onSurface = Color(0xFFF1F5F9), onSurfaceVariant = Color(0xFF94A3B8),
 )
 
 /**
